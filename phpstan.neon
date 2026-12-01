@@ -1,0 +1,19 @@
+parameters:
+  level: 8
+  bootstrapFiles:
+    - vendor/codeigniter4/framework/system/Test/bootstrap.php
+  dynamicConstantNames:
+    - ENVIRONMENT
+    - CI_DEBUG
+  paths:
+    - app/Commands
+    - app/Common
+    - app/Controllers
+    - app/Features
+    - app/Filters
+    - app/Config/App.php
+    - app/Config/Events.php
+    - app/Config/Exceptions.php
+    - app/Config/Filters.php
+    - app/Config/Routes.php
+    - app/Config/Services.php

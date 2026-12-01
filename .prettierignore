@@ -1,0 +1,7 @@
+vendor/
+node_modules/
+writable/
+public/swagger-ui/
+app/Views/
+composer.lock
+package-lock.json
